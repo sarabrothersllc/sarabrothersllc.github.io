@@ -117,7 +117,7 @@ const fallbackData = {
         "assets/images/products/prod_img_07.png",
         "assets/images/products/prod_img_08.png"
       ],
-      "bestFor": "Growing FBA, ecommerce, and warehouse teams."
+      "bestFor": "Clip & Save - Extra discounts on Amazon.com"
     },
     {
       "id": "3000",
@@ -141,7 +141,7 @@ const fallbackData = {
         "assets/images/products/prod_img_07.png",
         "assets/images/products/prod_img_08.png"
       ],
-      "bestFor": "Clip $5 Extra off coupon on Amazon.com<br>High-volume operations that need fewer reorders."
+      "bestFor": "Clip & Save - Extra discounts on Amazon.com<br>High-volume operations that need fewer reorders."
     }
   ],
   "story": {
