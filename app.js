@@ -253,7 +253,7 @@ const fallbackData = {
   ],
   "announcements": [
     "**** Authenticity Check: Sold Exclusively on Amazon.com and eBay.com ****",
-    "Buy from authentic *** SARA Brothers **** official seller / store only"
+    "Buy from authentic *** SARA Brothers **** official seller / store only",
     "Stock clearance sale on 4-pack and 6-pack, ~90% discount for limited time",
   ]
 };
@@ -334,6 +334,7 @@ function productCard(product, index) {
     </div>
     <p>${product.bestFor}</p>
     <a class="button ghost" href="${product.amazon}" aria-label="Buy ${product.shortName} on Amazon">Buy on Amazon</a>
+    <a class="button ghost" href="${product.amazon}" aria-label="Buy ${product.shortName} on eBay">Buy on eBay</a>
   `;
 
   article.addEventListener("click", (event) => {
