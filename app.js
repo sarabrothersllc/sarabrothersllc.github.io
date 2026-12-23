@@ -252,9 +252,9 @@ const fallbackData = {
     "More.."
   ],
   "announcements": [
-    "**** Authenticity Check: Sold Exclusively on Amazon.com ****",
-    "Heavy discounts for limited time - Only on amazon.com",
-    "Clip extra $5 Off coupon on 6 pack for limited time!"
+    "**** Authenticity Check: Sold Exclusively on Amazon.com and eBay.com ****",
+    "Buy from authentic *** SARA Brothers **** official seller / store only"
+    "Stock clearance sale on 4-pack and 6-pack, ~90% discount for limited time",
   ]
 };
 
