@@ -3904,3 +3904,32 @@ button[disabled] {
   cursor: default;
   pointer-events: none;
 }
+
+.modal-buy-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.modal-detail-compact .button.is-disabled {
+  opacity: 0.65;
+  cursor: default;
+  pointer-events: none;
+}
+.product-card .button,
+.product-card a.button.primary,
+.product-card span.button.primary {
+  background: #17201b !important;
+  color: #ffffff !important;
+  border-color: #17201b !important;
+}
+
+.product-card .button.is-disabled {
+  opacity: 0.45 !important;
+  cursor: default !important;
+  pointer-events: none !important;
+}
+.product-card .button + .button {
+  margin-top: 10px;
+}

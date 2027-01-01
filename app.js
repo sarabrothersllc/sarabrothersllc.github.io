@@ -93,7 +93,7 @@ const fallbackData = {
         "assets/images/products/prod_img_07.png",
         "assets/images/products/prod_img_08.png"
       ],
-      "bestFor": "New shops, home offices, and lower-volume shipping desks."
+      "bestFor": "Clip & Save - Extra discounts on Amazon.com<br>New shops, home offices, and lower-volume shipping desks."
     },
     {
       "id": "2000",
@@ -549,7 +549,12 @@ function renderProductDetailModal(product) {
             <p class="eyebrow">Product details</p>
             <h2 id="productDetailTitle">${product.shortName} (${product.pack})</h2>
           </div>
-          <a class="button primary modal-buy-button" id="modalQualityBuy" href="${product.amazon}">Buy Selected Pack</a>
+          <div class="modal-buy-actions">
+            <a class="button primary modal-buy-button" id="modalQualityBuy" href="${product.amazon}" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
+            ${product.id === "2000"
+              ? `<span class="button primary is-disabled" aria-disabled="true">not sold on eBay</span>`
+              : `<a class="button primary modal-buy-button" href="${product.ebay || product.amazon}" target="_blank" rel="noopener noreferrer">Buy on eBay</a>`}
+          </div>
         </div>
         <p class="modal-detail-note">Shown with the actual SARA Brothers 4x6 sample label artwork used for the product.</p>
       </header>
@@ -628,6 +633,11 @@ function renderProductDetailModal(product) {
 
   protectImages(modalBody);
 }
+
+
+
+
+
 
 function openProductDetailModal(productId, triggerElement) {
   const product = selectProduct(productId);
