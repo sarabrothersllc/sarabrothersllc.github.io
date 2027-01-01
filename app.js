@@ -333,8 +333,10 @@ function productCard(product, index) {
       </div>
     </div>
     <p>${product.bestFor}</p>
-    <a class="button ghost" href="${product.amazon}" aria-label="Buy ${product.shortName} on Amazon">Buy on Amazon</a>
-    <a class="button ghost" href="${product.amazon}" aria-label="Buy ${product.shortName} on eBay">Buy on eBay</a>
+    <a class="button ghost" href="${product.amazon}" target="_blank" rel="noopener noreferrer" aria-label="Buy ${product.shortName} on Amazon">Buy on Amazon</a>
+    ${product.id === "2000"
+      ? `<span class="button ghost is-disabled" aria-disabled="true">not sold on eBay</span>`
+      : `<a class="button ghost" href="${product.ebay || product.amazon}" target="_blank" rel="noopener noreferrer" aria-label="Buy ${product.shortName} on eBay">Buy on eBay</a>`}
   `;
 
   article.addEventListener("click", (event) => {
